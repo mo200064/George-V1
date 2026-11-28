@@ -1,5 +1,5 @@
 local Ids = {
-    ["5470557046"]  = { Date = "9999/99/99 99:99:99", Protected = true, Cmds = true, Op = true, Premium = true },
+    ["5470557046"]  = { Date = "2027/09/25 23:14:00", Protected = true, Cmds = true, Op = true, Premium = true },
     ["951402104"]   = { Date = "9999/99/99 99:99:99", Protected = false, Cmds = false, Op = true, Premium = false },
     ["5522233060"]  = { Date = "9999/99/99 99:99:99", Protected = false, Cmds = false, Op = true, Premium = false },
     ["1688944019"]  = { Date = "9999/99/99 99:99:99", Protected = false, Cmds = false, Op = false, Premium = true },     
